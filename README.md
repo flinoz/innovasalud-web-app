@@ -85,7 +85,7 @@ Sigue estos pasos para poner en marcha la aplicación en tu máquina local.
 ## 📜 Licencia
 
 Este proyecto se encuentra bajo una licencia de derechos de autor exclusivos.
-Copyright (c) 2025 Felipe Lino. Todos los derechos reservados.
+Copyright (c) 2025 Flinoz. Todos los derechos reservados.
 
 Para más detalles, consulta el archivo LICENSE.
 
